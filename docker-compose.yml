@@ -1,0 +1,25 @@
+﻿services:                      # daftar program yang dijalankan
+  db:                          # service 1: database (nama ini juga jadi alamat host-nya)
+    image: postgres:16         # pakai image PostgreSQL versi 16 (image = paket program siap pakai)
+    environment:               # variabel pengaturan di dalam container
+      POSTGRES_DB: postgres    # nama database awal
+      POSTGRES_USER: odoo      # nama user database
+      POSTGRES_PASSWORD: odoo  # password user (cukup untuk belajar lokal, jangan dipakai di produksi)
+    volumes:
+      - db-data:/var/lib/postgresql/data   # simpan data database di volume db-data, supaya tidak hilang saat container dihapus
+  odoo:                        # service 2: aplikasi Odoo
+    image: odoo:18.0           # image Odoo versi 18.0
+    depends_on:
+      - db                     # jalankan db dulu sebelum odoo
+    ports:
+      - "8069:8069"            # kiri = port di laptopmu, kanan = port di dalam container
+    environment:
+      HOST: db                 # Odoo mencari database di service bernama db
+      USER: odoo               # login ke database dengan user odoo
+      PASSWORD: odoo           # password yang sama dengan POSTGRES_PASSWORD
+    volumes:
+      - odoo-data:/var/lib/odoo           # data Odoo (file upload, session) disimpan di volume odoo-data
+      - ./addons:/mnt/extra-addons        # folder addons di laptopmu dipasang ke dalam container sebagai tempat modul custom
+volumes:                       # deklarasi nama volume yang dipakai di atas
+  db-data:
+  odoo-data:
