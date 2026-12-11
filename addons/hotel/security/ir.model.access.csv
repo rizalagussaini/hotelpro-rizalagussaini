@@ -1,0 +1,15 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_hotel_room_type_receptionist,hotel.room.type resepsionis,model_hotel_room_type,group_hotel_receptionist,1,0,0,0
+access_hotel_room_type_manager,hotel.room.type manajer,model_hotel_room_type,group_hotel_manager,1,1,1,1
+access_hotel_room_receptionist,hotel.room resepsionis,model_hotel_room,group_hotel_receptionist,1,1,0,0
+access_hotel_room_manager,hotel.room manajer,model_hotel_room,group_hotel_manager,1,1,1,1
+access_hotel_rate_plan_receptionist,hotel.rate.plan resepsionis,model_hotel_rate_plan,group_hotel_receptionist,1,0,0,0
+access_hotel_rate_plan_manager,hotel.rate.plan manajer,model_hotel_rate_plan,group_hotel_manager,1,1,1,1
+access_hotel_rate_season_receptionist,hotel.rate.season resepsionis,model_hotel_rate_season,group_hotel_receptionist,1,0,0,0
+access_hotel_rate_season_manager,hotel.rate.season manajer,model_hotel_rate_season,group_hotel_manager,1,1,1,1
+access_hotel_rate_override_receptionist,hotel.rate.override resepsionis,model_hotel_rate_override,group_hotel_receptionist,1,0,0,0
+access_hotel_rate_override_manager,hotel.rate.override manajer,model_hotel_rate_override,group_hotel_manager,1,1,1,1
+access_hotel_reservation_receptionist,hotel.reservation resepsionis,model_hotel_reservation,group_hotel_receptionist,1,1,1,0
+access_hotel_reservation_manager,hotel.reservation manajer,model_hotel_reservation,group_hotel_manager,1,1,1,1
+access_hotel_reservation_night_receptionist,hotel.reservation.night resepsionis,model_hotel_reservation_night,group_hotel_receptionist,1,1,1,1
+access_hotel_reservation_night_manager,hotel.reservation.night manajer,model_hotel_reservation_night,group_hotel_manager,1,1,1,1

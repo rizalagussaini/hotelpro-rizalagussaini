@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_hotel_root" name="Hotel" sequence="20"
+              groups="group_hotel_receptionist"/>
+
+    <menuitem id="menu_hotel_reservation" name="Reservasi" parent="menu_hotel_root"
+              action="hotel_reservation_action" sequence="10"/>
+    <menuitem id="menu_hotel_room" name="Kamar" parent="menu_hotel_root"
+              action="hotel_room_action" sequence="20"/>
+
+    <menuitem id="menu_hotel_config" name="Konfigurasi" parent="menu_hotel_root"
+              sequence="90" groups="group_hotel_manager"/>
+    <menuitem id="menu_hotel_room_type" name="Tipe Kamar" parent="menu_hotel_config"
+              action="hotel_room_type_action" sequence="10"/>
+    <menuitem id="menu_hotel_rate_plan" name="Rate Plan" parent="menu_hotel_config"
+              action="hotel_rate_plan_action" sequence="20"/>
+</odoo>

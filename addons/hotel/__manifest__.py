@@ -1,0 +1,21 @@
+{
+    'name': 'HotelPro - Reservasi',
+    'version': '18.0.1.0.0',
+    'summary': 'Reservasi kamar dengan tarif per malam dan diskon menginap panjang',
+    'category': 'Services/Hotel',
+    'author': 'Rizal Agus Saini',
+    'license': 'LGPL-3',
+    'depends': ['base', 'mail'],
+    'data': [
+        'security/hotel_security.xml',
+        'security/ir.model.access.csv',
+        'data/ir_sequence_data.xml',
+        'views/hotel_room_type_views.xml',
+        'views/hotel_room_views.xml',
+        'views/hotel_rate_plan_views.xml',
+        'views/hotel_reservation_views.xml',
+        'views/hotel_menus.xml',
+    ],
+    'application': True,
+    'installable': True,
+}
