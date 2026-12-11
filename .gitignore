@@ -2,4 +2,6 @@
 *.pyc
 .env
 .vscode/
-docs/
+
+docs/materi-persesi-hotelpro/
+docs/odoo_database/
